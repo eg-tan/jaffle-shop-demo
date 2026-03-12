@@ -1,9 +1,5 @@
-with
-
-locations as (
-
-    select * from {{ ref('stg_locations') }}
-
-)
-
-select * from locations
+WITH
+    locations AS (
+        SELECT * FROM {{ ref('stg_locations') }}
+    )
+SELECT * FROM locations

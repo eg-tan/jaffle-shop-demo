@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(venv/Scripts/pip show:*)",
+      "Bash(cd C:/Users/e.tananayko/Desktop/repos/jaffle-shop && python -c \"import requests; print\\('OK - no warnings'\\)\")",
+      "Read(//c/Users/e.tananayko/.dbt/**)"
+    ]
+  }
+}

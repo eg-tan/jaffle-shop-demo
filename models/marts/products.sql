@@ -1,9 +1,5 @@
-with
-
-products as (
-
-    select * from {{ ref('stg_products') }}
-
-)
-
-select * from products
+WITH
+    products AS (
+        SELECT * FROM {{ ref('stg_products') }}
+    )
+SELECT * FROM products

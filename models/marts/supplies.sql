@@ -1,9 +1,5 @@
-with
-
-supplies as (
-
-    select * from {{ ref('stg_supplies') }}
-
-)
-
-select * from supplies
+WITH
+    supplies AS (
+        SELECT * FROM {{ ref('stg_supplies') }}
+    )
+SELECT * FROM supplies

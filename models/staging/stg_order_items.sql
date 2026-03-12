@@ -1,22 +1,12 @@
-with
-
-source as (
-
-    select * from {{ source('ecom', 'raw_items') }}
-
-),
-
-renamed as (
-
-    select
-
-        ----------  ids
-        id as order_item_id,
-        order_id,
-        sku as product_id
-
-    from source
-
-)
-
-select * from renamed
+WITH
+    source AS (
+        SELECT * FROM {{ source('ecom', 'raw_items') }}
+    )
+    , renamed AS (
+        SELECT
+            id AS order_item_id
+            , order_id
+            , sku AS product_id
+        FROM source
+    )
+SELECT * FROM renamed
